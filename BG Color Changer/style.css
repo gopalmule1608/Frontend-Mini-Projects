@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+    width: 23rem;
+    height: 20rem;
+    border-radius: 10px;
+    box-shadow: 2px 2px 7px rgb(61, 61, 61), -2px -2px 7px rgb(61, 61, 61);
+}
+
+.container h1 {
+    margin-bottom: 1rem;
+    border-bottom: 2px solid;
+    padding: 10px;
+}
+
+.inputDiv {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+}
+
+.inputDiv #input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid;
+    outline: none;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.inputDiv .applyBtn {
+    padding: 7px 13px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    transition: all linear 0.3s;
+}
+
+.inputDiv .applyBtn:active {
+    scale: calc(0.9);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 20px 0px;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.buttons .btn {
+    padding: 8px 16px;
+    font-size: 16px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+    transition: all linear 0.3s;
+}
+
+.buttons .btn:active {
+    scale: calc(0.9);
+}
+
+.randomBtn {
+    padding: 10px 16px;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 7px;
+    background-color: orange;
+    transition: all linear 0.3s;
+    width: 100%;
+}
+
+.randomBtn:active {
+    scale: calc(0.9);
+}
